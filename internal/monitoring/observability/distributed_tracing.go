@@ -7,7 +7,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-workforce-time/pkg/logger"
 	"go.opentelemetry.io/otel"
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/codes"
@@ -31,7 +31,7 @@ type TraceConfig struct {
 // DefaultTraceConfig returns default tracing configuration
 func DefaultTraceConfig() *TraceConfig {
 	return &TraceConfig{
-		ServiceName:      "mcp-hulk",
+		ServiceName:      "mcp-workforce-time",
 		ServiceVersion:   "1.0.0",
 		Environment:      "production",
 		SamplingRate:     1.0,

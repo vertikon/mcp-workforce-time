@@ -10,7 +10,7 @@ import (
 	"text/template"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-workforce-time/pkg/logger"
 	"go.uber.org/zap"
 )
 

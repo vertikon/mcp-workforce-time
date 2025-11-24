@@ -1,7 +1,7 @@
 # 🤖 Claude Code - Guia de Resolucao de GAPs V9.0
 
 **Relatorio #1**
-**Projeto:** mcp-hulk
+**Projeto:** mcp-workforce-time
 **Data:** 2025-11-20 11:30:36
 **Validator:** V9.4
 **Score:** 85.0%

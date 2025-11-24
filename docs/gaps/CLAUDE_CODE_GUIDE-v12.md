@@ -1,7 +1,7 @@
 # 🤖 Claude Code - Guia de Resolucao de GAPs V9.0
 
 **Relatorio #12**
-**Projeto:** mcp-hulk
+**Projeto:** mcp-workforce-time
 **Data:** 2025-11-20 19:16:35
 **Validator:** V9.4
 **Score:** 85.0%
@@ -27,7 +27,7 @@
 
 **Severidade:** critical | **Prioridade:** 1 | **Tempo:** 30-60 minutos
 
-**Descricao:** Nao compila: # github.com/vertikon/mcp-hulk/internal/core/transformer
+**Descricao:** Nao compila: # github.com/vertikon/mcp-workforce-time/internal/core/transformer
 internal\core\transformer\positional_encoding.go:47:16: undefined: ALiBiBias
 internal\core\transformer\positional_encoding.go:414:28: method Ro...
 

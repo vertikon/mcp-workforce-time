@@ -4,7 +4,7 @@ package serverless
 import (
 	"context"
 
-	cloudserverless "github.com/vertikon/mcp-hulk/internal/infrastructure/cloud/serverless"
+	cloudserverless "github.com/vertikon/mcp-workforce-time/internal/infrastructure/cloud/serverless"
 )
 
 // CloudFunctions provides cloud functions operations (GCP/Azure)

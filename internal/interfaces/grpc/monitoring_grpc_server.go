@@ -3,10 +3,10 @@ package grpc
 import (
 	"context"
 
-	monitoringv1 "github.com/vertikon/mcp-hulk/api/generated/go/monitoring/v1"
-	"github.com/vertikon/mcp-hulk/internal/interfaces/grpc/converters"
-	"github.com/vertikon/mcp-hulk/internal/services"
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	monitoringv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/monitoring/v1"
+	"github.com/vertikon/mcp-workforce-time/internal/interfaces/grpc/converters"
+	"github.com/vertikon/mcp-workforce-time/internal/services"
+	"github.com/vertikon/mcp-workforce-time/pkg/logger"
 	"go.uber.org/zap"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/codes"

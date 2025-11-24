@@ -1,7 +1,7 @@
 package converters
 
 import (
-	monitoringv1 "github.com/vertikon/mcp-hulk/api/generated/go/monitoring/v1"
+	monitoringv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/monitoring/v1"
 )
 
 // ToProtoGetMetricsResponse converts map response to protobuf

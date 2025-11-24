@@ -7,8 +7,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/mock"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
-	"github.com/vertikon/mcp-hulk/internal/infrastructure/llm"
+	"github.com/vertikon/mcp-workforce-time/internal/application/dtos"
+	"github.com/vertikon/mcp-workforce-time/internal/infrastructure/llm"
 )
 
 // MockLLMClient is a mock implementation of LLMClient

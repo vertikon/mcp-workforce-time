@@ -6,10 +6,10 @@ import (
 	"log"
 	"time"
 
-	aiv1 "github.com/vertikon/mcp-hulk/api/generated/go/ai/v1"
-	mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
-	monitoringv1 "github.com/vertikon/mcp-hulk/api/generated/go/monitoring/v1"
-	templatev1 "github.com/vertikon/mcp-hulk/api/generated/go/template/v1"
+	aiv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/ai/v1"
+	mcpv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/mcp/v1"
+	monitoringv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/monitoring/v1"
+	templatev1 "github.com/vertikon/mcp-workforce-time/api/generated/go/template/v1"
 	"google.golang.org/grpc"
 	"google.golang.org/grpc/credentials/insecure"
 )

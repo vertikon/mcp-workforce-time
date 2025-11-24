@@ -1,4 +1,4 @@
-# 📊 Relatorio de Validacao #10 - mcp-hulk
+# 📊 Relatorio de Validacao #10 - mcp-workforce-time
 
 **Data:** 2025-11-20 17:01:08
 **Validador:** V9.4
@@ -17,7 +17,7 @@
 ## ❌ Issues Criticos
 
 5. **Codigo compila**
-   - Nao compila: # github.com/vertikon/mcp-hulk/internal/core/crush
+   - Nao compila: # github.com/vertikon/mcp-workforce-time/internal/core/crush
 internal\core\crush\memory_optimizer.go:678:20: cannot use &gc.stats.MemoryReclaimedMB (value of type *float64) as *int64 value in argument to atomic...
    - *Sugestao:* Corrija os erros de compilacao listados
 16. **Nil Pointer Check**

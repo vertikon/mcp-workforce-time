@@ -1,7 +1,7 @@
 # 🤖 Claude Code - Guia de Resolucao de GAPs V9.0
 
 **Relatorio #11**
-**Projeto:** mcp-hulk
+**Projeto:** mcp-workforce-time
 **Data:** 2025-11-20 17:03:07
 **Validator:** V9.4
 **Score:** 85.0%
@@ -27,7 +27,7 @@
 
 **Severidade:** critical | **Prioridade:** 1 | **Tempo:** 30-60 minutos
 
-**Descricao:** Nao compila: # github.com/vertikon/mcp-hulk/internal/core/state
+**Descricao:** Nao compila: # github.com/vertikon/mcp-workforce-time/internal/core/state
 internal\core\state\distributed_store.go:543:22: invalid operation: cannot take address of dss.stats.LockWaitTime.Nanoseconds() (value of type int64)...
 
 ---

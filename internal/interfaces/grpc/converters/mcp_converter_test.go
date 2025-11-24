@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
+	mcpv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/mcp/v1"
+	"github.com/vertikon/mcp-workforce-time/internal/application/dtos"
 )
 
 func TestToProtoCreateMCPRequest(t *testing.T) {

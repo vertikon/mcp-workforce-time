@@ -4,7 +4,7 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/vertikon/mcp-hulk/internal/mcp/validators"
+	"github.com/vertikon/mcp-workforce-time/internal/mcp/validators"
 )
 
 // ValidateStructureInput represents input for ValidateStructure use case

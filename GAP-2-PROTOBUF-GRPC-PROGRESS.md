@@ -175,7 +175,7 @@ After code generation, update the gRPC servers:
 **File:** `internal/interfaces/grpc/mcp_grpc_server.go`
 
 ```go
-import mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
+import mcpv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/mcp/v1"
 
 // Replace interface{} with actual protobuf types
 func (s *MCPServer) CreateMCP(ctx context.Context, req *mcpv1.CreateMCPRequest) (*mcpv1.MCPResponse, error) {
@@ -210,10 +210,10 @@ func (s *MCPServer) CreateMCP(ctx context.Context, req *mcpv1.CreateMCPRequest) 
 
 ```go
 import (
-    mcpv1 "github.com/vertikon/mcp-hulk/api/generated/go/mcp/v1"
-    aiv1 "github.com/vertikon/mcp-hulk/api/generated/go/ai/v1"
-    templatev1 "github.com/vertikon/mcp-hulk/api/generated/go/template/v1"
-    monitoringv1 "github.com/vertikon/mcp-hulk/api/generated/go/monitoring/v1"
+    mcpv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/mcp/v1"
+    aiv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/ai/v1"
+    templatev1 "github.com/vertikon/mcp-workforce-time/api/generated/go/template/v1"
+    monitoringv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/monitoring/v1"
 )
 
 // Register services

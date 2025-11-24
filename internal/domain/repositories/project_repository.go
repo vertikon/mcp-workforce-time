@@ -4,7 +4,7 @@ package repositories
 import (
 	"context"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
+	"github.com/vertikon/mcp-workforce-time/internal/domain/entities"
 )
 
 // ProjectRepository defines the interface for Project persistence

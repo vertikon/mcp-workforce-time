@@ -8,7 +8,7 @@ import (
 	"strings"
 	"time"
 
-	"github.com/vertikon/mcp-hulk/pkg/logger"
+	"github.com/vertikon/mcp-workforce-time/pkg/logger"
 	"go.uber.org/zap"
 )
 
@@ -106,7 +106,7 @@ func (av *ArchitectureValidator) getBlockRules() []BlockRule {
 		{
 			Block:            "B4",
 			Name:             "Domain Layer - No Infrastructure Imports",
-			ForbiddenImports: []string{"internal/infrastructure", "github.com/vertikon/mcp-hulk/internal/infrastructure"},
+			ForbiddenImports: []string{"internal/infrastructure", "github.com/vertikon/mcp-workforce-time/internal/infrastructure"},
 			Description:      "BLOCO-4 nunca importa BLOCO-7",
 		},
 		// B4 - Domain Layer: Não pode importar B8, B9, B13
@@ -117,8 +117,8 @@ func (av *ArchitectureValidator) getBlockRules() []BlockRule {
 				"internal/interfaces",
 				"internal/security",
 				"scripts",
-				"github.com/vertikon/mcp-hulk/internal/interfaces",
-				"github.com/vertikon/mcp-hulk/internal/security",
+				"github.com/vertikon/mcp-workforce-time/internal/interfaces",
+				"github.com/vertikon/mcp-workforce-time/internal/security",
 			},
 			Description: "BLOCO-4 não conhece infraestrutura nem detalhes técnicos",
 		},

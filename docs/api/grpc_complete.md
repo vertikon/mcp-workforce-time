@@ -175,7 +175,7 @@ Os conversores fazem a ponte entre tipos protobuf e DTOs da aplicação:
 
 ```go
 import (
-    "github.com/vertikon/mcp-hulk/internal/interfaces/grpc"
+    "github.com/vertikon/mcp-workforce-time/internal/interfaces/grpc"
     "google.golang.org/grpc"
 )
 

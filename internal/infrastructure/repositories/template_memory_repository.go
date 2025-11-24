@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/vertikon/mcp-hulk/internal/domain/entities"
-	"github.com/vertikon/mcp-hulk/internal/domain/repositories"
+	"github.com/vertikon/mcp-workforce-time/internal/domain/entities"
+	"github.com/vertikon/mcp-workforce-time/internal/domain/repositories"
 )
 
 // TemplateMemoryRepository implements an in-memory template repository

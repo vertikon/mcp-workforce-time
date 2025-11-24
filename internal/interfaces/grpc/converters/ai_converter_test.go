@@ -5,8 +5,8 @@ import (
 
 	"github.com/stretchr/testify/assert"
 	"github.com/stretchr/testify/require"
-	aiv1 "github.com/vertikon/mcp-hulk/api/generated/go/ai/v1"
-	"github.com/vertikon/mcp-hulk/internal/application/dtos"
+	aiv1 "github.com/vertikon/mcp-workforce-time/api/generated/go/ai/v1"
+	"github.com/vertikon/mcp-workforce-time/internal/application/dtos"
 )
 
 func TestToDTOChatRequest(t *testing.T) {

@@ -1,7 +1,7 @@
 # 🤖 Claude Code - Guia de Resolucao de GAPs V9.0
 
 **Relatorio #6**
-**Projeto:** mcp-hulk
+**Projeto:** mcp-workforce-time
 **Data:** 2025-11-20 16:35:34
 **Validator:** V9.4
 **Score:** 85.0%
@@ -27,9 +27,9 @@
 
 **Severidade:** critical | **Prioridade:** 1 | **Tempo:** 1-2 horas
 
-**Descricao:** Nao compila: # github.com/vertikon/mcp-hulk/cmd
+**Descricao:** Nao compila: # github.com/vertikon/mcp-workforce-time/cmd
 cmd\main.go:78:2: declared and not used: cacheInstance
-# github.com/vertikon/mcp-hulk/internal/mcp/protocol
+# github.com/vertikon/mcp-workforce-time/internal/mcp/protocol
 internal\mcp\protocol\handlers.go:344:4: h.parseParams un...
 
 ---
